@@ -70,6 +70,7 @@ try {
       .replaceAll('__SITE_ID__', siteId)
       .replaceAll('__SITE_TITLE__', escapeHtml(site.title))
       .replaceAll('__SITE_DESCRIPTION__', escapeHtml(site.description))
+      .replaceAll('__SITE_ROBOTS__', escapeHtml(site.robots))
       .replaceAll('__CANONICAL_URL__', `https://${site.hostname}/`)
       .replace('__STRUCTURED_DATA__', structuredData)
 
@@ -79,11 +80,16 @@ try {
       await writeFile(path.join(outputRoot, 'index.html'), html)
     }
 
+    const sitemapAdvertisement = site.sitemap
+      ? `Sitemap: https://${site.hostname}/sitemap.xml\n`
+      : ''
     await writeFile(
       path.join(outputRoot, `robots-${siteId}.txt`),
-      `User-agent: *\nAllow: /\nSitemap: https://${site.hostname}/sitemap.xml\n`,
+      `User-agent: *\nAllow: /\n${sitemapAdvertisement}`,
     )
-    await writeFile(path.join(outputRoot, `sitemap-${siteId}.xml`), createSitemap(site))
+    if (site.sitemap) {
+      await writeFile(path.join(outputRoot, `sitemap-${siteId}.xml`), createSitemap(site))
+    }
   }
 
   if (env.VERCEL === '1') {

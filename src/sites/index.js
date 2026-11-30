@@ -7,6 +7,8 @@ export const sites = {
   vilnius: {
     home: VilniusHome,
     hostname: 'baznyciavilniuje.lt',
+    robots: 'index,follow',
+    sitemap: true,
     title: 'Bažnyčia Vilniuje',
     description:
       'Bažnyčia Vilniuje – mes esame tikintieji Viešpatyje Jėzuje Kristuje, asmeniškai priėmę Jį kaip savo Gelbėtoją ir susirenkantys kartu bažnyčios gyvenimui.',
@@ -18,6 +20,8 @@ export const sites = {
   siauliai: {
     home: SiauliaiHome,
     hostname: 'baznyciasiauliuose.lt',
+    robots: 'index,follow',
+    sitemap: true,
     title: 'Bažnyčia Šiauliuose',
     description:
       'Bažnyčia Šiauliuose – mes esame tikintieji Viešpatyje Jėzuje Kristuje, asmeniškai priėmę Jį kaip savo Gelbėtoją ir susirenkantys kartu bažnyčios gyvenimui.',
@@ -29,6 +33,8 @@ export const sites = {
   jonava: {
     home: JonavaHome,
     hostname: 'baznyciajonavoje.lt',
+    robots: 'index,follow',
+    sitemap: true,
     title: 'Bažnyčia Jonavoje',
     description:
       'Bažnyčia Jonavoje – mes esame tikintieji Viešpatyje Jėzuje Kristuje, asmeniškai priėmę Jį kaip savo Gelbėtoją ir susirenkantys kartu bažnyčios gyvenimui.',
@@ -40,6 +46,8 @@ export const sites = {
   hub: {
     home: HubHome,
     hostname: 'viespatiesjudejimas.lt',
+    robots: 'noindex,follow',
+    sitemap: false,
     title: 'Viešpaties Judėjimas',
     description: 'Bažnyčia Vilniuje · Bažnyčia Šiauliuose · Bažnyčia Jonavoje.',
   },

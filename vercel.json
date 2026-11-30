@@ -63,11 +63,6 @@
       "destination": "/sitemap-jonava.xml"
     },
     {
-      "source": "/sitemap.xml",
-      "has": [{ "type": "host", "value": "viespatiesjudejimas.lt" }],
-      "destination": "/sitemap-hub.xml"
-    },
-    {
       "source": "/",
       "has": [{ "type": "host", "value": "baznyciavilniuje.lt" }],
       "destination": "/site-vilnius.html"
